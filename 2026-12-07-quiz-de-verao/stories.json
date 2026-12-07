@@ -1,0 +1,52 @@
+{
+ "fotos_dir": "/home/claude/fotos-site",
+ "telas": [
+  {
+   "foto": "estrutura-real-56.webp",
+   "foto_h": 700,
+   "selo": "QUIZ DE VERÃO",
+   "rotulo": "Vem pro Rosa neste verão?",
+   "titulo": "3 perguntas rápidas antes da sua viagem",
+   "texto": "Toca na resposta que você acha certa. A explicação vem no story seguinte."
+  },
+  {
+   "foto": "praia-do-rosa.webp",
+   "foto_h": 700,
+   "selo": "PERGUNTA 1",
+   "rotulo": "Praia do Rosa",
+   "titulo": "Em dezembro dá pra ver baleia no Rosa?",
+   "texto": "Escolhe aí embaixo."
+  },
+  {
+   "foto": "estrutura-real-50.webp",
+   "foto_h": 520,
+   "selo": "PERGUNTA 2",
+   "resposta_rotulo": "RESPOSTA 1: É RARO",
+   "resposta": "A temporada das baleias é no inverno. No verão, o programa é praia, lagoa e piscina.",
+   "rotulo": "Na pousada",
+   "titulo": "Até que horas a piscina fica aberta?",
+   "texto": "Escolhe aí embaixo."
+  },
+  {
+   "foto": "suite-master-confort-1.webp",
+   "foto_h": 520,
+   "selo": "PERGUNTA 3",
+   "resposta_rotulo": "RESPOSTA 2: 20H",
+   "resposta": "A piscina com deck abre às 9h e fecha às 20h.",
+   "rotulo": "Chegada",
+   "titulo": "A partir de que horas dá pra fazer o check-in?",
+   "texto": "Escolhe aí embaixo."
+  },
+  {
+   "foto": "hero-piscina-deck-praia-do-rosa.webp",
+   "foto_h": 520,
+   "verde": true,
+   "selo": "SUA VEZ",
+   "resposta_rotulo": "RESPOSTA 3: 15H",
+   "resposta": "E o check-out é até as 12h.",
+   "rotulo": "Ficou faltando alguma?",
+   "titulo": "Qual pergunta você faria antes de vir?",
+   "texto": "Manda na caixinha que a gente responde aqui nos Stories. Reservando direto no site: 10% de desconto."
+  }
+ ]
+}
