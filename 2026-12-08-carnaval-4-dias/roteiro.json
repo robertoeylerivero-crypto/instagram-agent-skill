@@ -1,0 +1,10 @@
+{"fotos_dir": "/home/claude/fotos-site",
+ "cenas": [
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "titulo": "Seu Carnaval no Rosa,|em 4 dias", "sub": "e 10% mais barato reservando direto", "dur": 2.6},
+  {"foto": "estrutura-real-53.webp", "titulo": "Sáb 6: chega e estaciona", "sub": "vaga grátis, portão eletrônico", "dur": 2.8},
+  {"foto": "cafe-da-manha-real-3.webp", "titulo": "Dom 7, 9h: chega a cesta", "sub": "café da manhã, cortesia da casa", "dur": 2.8},
+  {"foto": "diferenciais-piscina.webp", "titulo": "Seg 8: dia de piscina", "sub": "aberta das 9h às 20h", "dur": 2.8},
+  {"foto": "estrutura-real-50.webp", "titulo": "Ter 9: churrasco da turma", "sub": "agende a churrasqueira na recepção", "dur": 2.8},
+  {"foto": "estrutura-real-54.webp", "titulo": "Festa no centrinho,|calma aqui", "sub": "Ibiraquera, a 1,3 km do centrinho", "dur": 2.8}
+ ],
+ "cta": {"titulo": "Carnaval no Rosa?|Reserve direto", "sub": "10% de desconto garantido", "rodape": "link na bio · @pousadaaurema", "dur": 3.4}}

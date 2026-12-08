@@ -1,0 +1,37 @@
+REEL · Ter 08/12 · Carnaval 2027 no Rosa em 4 dias, reservando direto com 10% de desconto · função: conversão
+Peça do dia (terça, sem tema no calendário, que terminou em 27/11): Reel de reserva direta com 10% de desconto.
+Ângulo novo em relação a 17/11 (mesmo quarto, 10% a menos), 24/11 (Natal e Réveillon) e 01/12 (3 perguntas antes de reservar):
+primeira peça dedicada ao Carnaval 2027 (6 a 9/02, sábado a terça), faltando 60 dias.
+Vídeo: reel.mp4 (1080x1920, H.264, 20,0 s, sem música; adicione um áudio em alta no app). Capa: 01-capa.jpg.
+Fotos reais do site oficial, sem pessoas e sem fotos com cara de IA.
+
+0,0–2,6 s   Piscina e deck (hero-piscina-deck)           "Seu Carnaval no Rosa, / em 4 dias"   sub: "e 10% mais barato reservando direto"   [GANCHO]
+2,6–5,4 s   Carro entre os coqueiros (estrutura-real-53) "Sáb 6: chega e estaciona"            sub: "vaga grátis, portão eletrônico"         [IDENTIFICAÇÃO]
+5,4–8,2 s   Cesta do café (cafe-da-manha-real-3)         "Dom 7, 9h: chega a cesta"            sub: "café da manhã, cortesia da casa"        [EXPERIÊNCIA]
+8,2–11,0 s  Piscina com agave (diferenciais-piscina)     "Seg 8: dia de piscina"               sub: "aberta das 9h às 20h"                   [EXPERIÊNCIA]
+11,0–13,8 s Piscina iluminada à noite (estrutura-real-50) "Ter 9: churrasco da turma"          sub: "agende a churrasqueira na recepção"     [DESEJO]
+13,8–16,6 s Prédio, deck e piscina (estrutura-real-54)   "Festa no centrinho, / calma aqui"    sub: "Ibiraquera, a 1,3 km do centrinho"      [DESEJO + localização honesta]
+16,6–20,0 s Tela verde                                   "Carnaval no Rosa? / Reserve direto"  "10% de desconto garantido" · "link na bio · @pousadaaurema"  [CONVERSÃO, repete "Carnaval/direto/10%" do gancho: loop]
+
+Nota do gancho (hookscore, calibrado em inglês): 62,6/100, empatado no topo das 5 opções testadas.
+Texto alternativo da capa: Piscina da Pousada Aurema com deck de madeira em degraus, palmeiras e céu azul, com o título "Seu Carnaval no Rosa, em 4 dias" e a frase "e 10% mais barato reservando direto".
+
+STORIES · Ter 08/12 · sequência de aproximação (postar ao longo da tarde; o Reel sai às 19h)
+Figurinhas vão no espaço vazio embaixo do texto de cada tela.
+
+1  story-1.jpg  Praia do Rosa vista do alto. FALTAM 60 DIAS "6 a 9 de fevereiro. Já sabe onde vai passar?"
+   Este ano são 4 dias, de sábado a terça.
+   Figurinha: CONTAGEM REGRESSIVA "Carnaval no Rosa" para 06/02/2027.
+2  story-2.jpg  Vista aérea da piscina. VALENDO "Carnaval pra você é festa ou descanso?"
+   Figurinha: ENQUETE "Festa / Descanso" (ou TESTE com 3 opções incluindo "Um pouco de cada").
+3  story-3.jpg  Prédio, deck e piscina. UM POUCO DE CADA "Dá pra ir pra festa e voltar pro sossego"
+   Ibiraquera, estrada principal, a 1,3 km do centrinho. Carro guardado no portão eletrônico.
+   Figurinha: às 19h, depois que o Reel sair, compartilhe o Reel por cima desta tela ("Novo Reel").
+4  story-4.jpg  Sala do Apto Premium. PRA TURMA TODA "Vem em quantos?"
+   Suíte de casal, apto triplo e apto com 2 quartos; a maioria com kitchenette.
+   Figurinha: CAIXA DE PERGUNTAS "Quantos vêm e quais datas?" (responda no direct indicando a acomodação).
+5  story-5.jpg  Fundo verde, piscina com deck. RESERVA DIRETA "10% de desconto reservando pelo site"
+   Figurinha: LINK https://auremabooking.com.br, texto "Reservar com 10%".
+   Amanhã: repostar o resultado da enquete da tela 2.
+
+GOOGLE: terça não é dia de post no Perfil da Empresa (seg/qua/sex).
