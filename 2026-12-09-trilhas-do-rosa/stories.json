@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos-site",
+ "telas": [
+  {"foto": "praia-do-rosa-mirante.webp", "foto_h": 700, "selo": "ENQUETE", "rotulo": "Verão no Rosa",
+   "titulo": "Você é de trilha ou de canga na areia?", "texto": "Vota aí embaixo."},
+  {"foto": "praia-do-rosa.webp", "foto_h": 700, "selo": "TESTE", "rotulo": "Caminho do Rei",
+   "titulo": "Do canto sul do Rosa até a Praia do Luz, quanto tempo a pé?", "texto": "Chuta no teste: 20 min, 1 hora ou 2 horas."},
+  {"foto": "rosa-norte.webp", "foto_h": 560, "selo": "A OUTRA TRILHA", "rotulo": "Canto norte",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Cerca de 20 minutos no trecho mais curto. Saindo do centrinho, uns 50.",
+   "titulo": "A do canto norte começa na piscina natural", "texto": "As duas trilhas e o que levar estão no post novo."},
+  {"foto": "estrutura-real-54.webp", "foto_h": 640, "selo": "E NA VOLTA", "rotulo": "Pousada Aurema",
+   "titulo": "Piscina aberta até as 20h", "texto": "Ibiraquera, a 1,3 km do centrinho do Rosa. Qual trilha você quer fazer? Manda na caixinha."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Verão no Rosa",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
