@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos",
+ "telas": [
+  {"foto": "estrutura-real-54.webp", "foto_h": 700, "selo": "ENQUETE", "rotulo": "Viagem com a turma",
+   "titulo": "No seu grupo, quem organiza a viagem?", "texto": "Vota aí: sou eu / sempre sobra pra alguém."},
+  {"foto": "estrutura-real-53.webp", "foto_h": 700, "selo": "TESTE", "rotulo": "Estacionamento",
+   "titulo": "Quantos carros cabem por acomodação aqui?", "texto": "Chuta no teste: 1, 2 ou 3."},
+  {"foto": "apto-premium-1.webp", "foto_h": 560, "selo": "POST NOVO", "rotulo": "Pousada Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Até 2 carros, no estacionamento gratuito com portão eletrônico.",
+   "titulo": "As 5 mensagens pro grupo estão no post", "texto": "Encaminha pro grupo da viagem."},
+  {"foto": "estrutura-real-55.webp", "foto_h": 640, "selo": "CAIXA DE PERGUNTAS", "rotulo": "Viagem em grupo",
+   "titulo": "O que a sua turma quer saber antes de vir?", "texto": "Manda na caixinha que a gente responde aqui nos Stories."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Verão no Rosa",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
