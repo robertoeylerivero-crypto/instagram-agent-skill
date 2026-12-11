@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/reel/fotos",
+ "telas": [
+  {"foto": "estrutura-real-55.webp", "foto_h": 700, "selo": "ENQUETE", "rotulo": "Férias em família",
+   "titulo": "Na sua família, quem ganha no ping-pong?", "texto": "Vota aí: os mais velhos / os mais novos."},
+  {"foto": "cafe-da-manha-real-3.webp", "foto_h": 700, "selo": "TESTE", "rotulo": "Café da manhã",
+   "titulo": "A cesta do café chega que horas aqui?", "texto": "Chuta no teste: 8h, 9h ou 10h."},
+  {"foto": "apto-premium-1.webp", "foto_h": 560, "selo": "REEL NOVO", "rotulo": "Pousada Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Por volta das 9h, cortesia da casa.",
+   "titulo": "Um dia de vô, pai e neto no Reel de hoje", "texto": "Compartilha com quem organiza a viagem da família."},
+  {"foto": "estrutura-real-51.webp", "foto_h": 640, "selo": "CAIXA DE PERGUNTAS", "rotulo": "Viagem de verão",
+   "titulo": "Quem vem com você nas férias?", "texto": "Conta na caixinha: só a família, os avós, a turma toda?"},
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Verão no Rosa",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
