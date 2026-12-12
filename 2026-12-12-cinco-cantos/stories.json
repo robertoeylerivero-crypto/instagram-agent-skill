@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/reel/fotos",
+ "telas": [
+  {"foto": "estrutura-real-54.webp", "foto_h": 700, "selo": "ENQUETE", "rotulo": "Sábado no Rosa",
+   "titulo": "Deck da piscina ou mesa de ping-pong?", "texto": "Vota aí: onde você passaria a tarde?"},
+  {"foto": "estrutura-real-56.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Pousada Aurema",
+   "titulo": "Quantas acomodações tem a Aurema?", "texto": "Chuta no teste: 8, 15 ou 20."},
+  {"foto": "apto-triplo-conforto-1.webp", "foto_h": 560, "selo": "REEL NOVO", "rotulo": "Pousada Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "São 8, e a maioria tem kitchenette.",
+   "titulo": "5 cantos da Aurema no Reel de hoje", "texto": "Comenta lá o número do seu."},
+  {"foto": "estrutura-real-51.webp", "foto_h": 640, "selo": "CAIXA DE PERGUNTAS", "rotulo": "Viagem de verão",
+   "titulo": "Qual é o seu canto preferido numa viagem?", "texto": "Conta na caixinha: piscina, jardim, cozinha..."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Verão no Rosa",
+   "titulo": "Garanta o seu canto no verão", "texto": "10% de desconto reservando pelo site. Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
