@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/car/fotos",
+ "telas": [
+  {"foto": "praia-do-rosa.DWxKzsod_Z15esQ.webp", "foto_h": 700, "selo": "ENQUETE", "rotulo": "Domingo de verão",
+   "titulo": "Na hora da mala, você é...", "texto": "Do tipo que leva demais ou do tipo que sempre esquece algo?"},
+  {"foto": "rosa-norte.BezOZuSD_Z2dN9wC.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Trilha no Rosa",
+   "titulo": "Qual calçado vai pra trilha?", "texto": "Chinelo ou tênis? Chuta no teste."},
+  {"foto": "praia-do-ouvidor.BXswetin_ZDaVga.webp", "foto_h": 560, "selo": "POST NOVO", "rotulo": "Pousada Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Tênis ou sandália de trilha, até nas trilhas mais fáceis.",
+   "titulo": "A lista completa tá no post de hoje", "texto": "6 itens pra mala de verão. Salva antes de viajar."},
+  {"foto": "apto-triplo-conforto-1.7rMX79ks_2gKC3J.webp", "foto_h": 640, "selo": "CAIXA DE PERGUNTAS", "rotulo": "Mala de praia",
+   "titulo": "O que nunca falta na sua mala?", "texto": "Conta na caixinha: a gente junta as melhores dicas."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Mala pronta?",
+   "titulo": "Agora só falta a reserva", "texto": "10% de desconto reservando pelo site. Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}

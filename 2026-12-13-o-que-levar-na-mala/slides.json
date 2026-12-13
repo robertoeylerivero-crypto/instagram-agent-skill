@@ -1,0 +1,82 @@
+[
+{
+"tipo": "capa",
+"foto": "praia-do-rosa-mirante.Dr9zcYjw_Q4C0R.webp",
+"fy": 0.4,
+"tag": "Dica de viagem · O que levar",
+"titulo": "O que não pode faltar na mala pro Rosa",
+"sub": "6 itens pro verão que fazem falta quando ficam em casa. Salva pra fazer a mala."
+},
+{
+"tipo": "interno",
+"foto": "rosa-norte.BezOZuSD_Z2dN9wC.webp",
+"rotulo": "1 · Nos pés",
+"titulo": "Tênis ou sandália de trilha",
+"texto": "As trilhas do Rosa começam na areia, e até as mais fáceis pedem calçado firme. O chinelo fica pra praia.",
+"foto_h": 720
+},
+{
+"tipo": "interno",
+"foto": "praia-do-rosa.DWxKzsod_Z15esQ.webp",
+"rotulo": "2 · Contra o sol",
+"titulo": "Protetor solar e chapéu",
+"texto": "De dezembro a março os dias são longos e quentes. Pra trilha, saia cedo: a luz é mais suave e o calor, menor.",
+"foto_h": 720
+},
+{
+"tipo": "interno",
+"foto": "praia-do-ouvidor.BXswetin_ZDaVga.webp",
+"rotulo": "3 · Na mochila",
+"titulo": "Garrafa de água e um lanche",
+"texto": "No caminho da Praia Vermelha e em boa parte das trilhas não tem onde comprar nada.",
+"foto_h": 720
+},
+{
+"tipo": "interno",
+"foto": "estrutura-real-1.CrMO27al_Z1xUasL.webp",
+"rotulo": "4 · Pra piscina e pro mar",
+"titulo": "Uma roupa de banho de reserva",
+"texto": "Manhã de piscina, aberta das 9h às 20h, e tarde de praia. Com duas, sempre tem uma seca.",
+"foto_h": 720
+},
+{
+"tipo": "interno",
+"foto": "apto-triplo-conforto-1.7rMX79ks_2gKC3J.webp",
+"rotulo": "5 · Pra kitchenette",
+"titulo": "O básico do mercado",
+"texto": "A maioria das acomodações tem kitchenette. Fruta, água gelada e o lanche da trilha ficam ali no quarto.",
+"foto_h": 720
+},
+{
+"tipo": "interno",
+"foto": "estrutura-real-56.BvfT8Ce6_ZEy72q.webp",
+"rotulo": "6 · Pra turma",
+"titulo": "A lista do churrasco combinada",
+"texto": "A churrasqueira é agendada na recepção. Combine antes quem leva a carne, o carvão e a sobremesa.",
+"foto_h": 720
+},
+{
+"tipo": "resumo",
+"rotulo": "Resumo pra print",
+"titulo": "Mala de verão pro Rosa",
+"itens": [
+"Tênis ou sandália de trilha",
+"Protetor solar e chapéu",
+"Garrafa de água e lanche",
+"Roupa de banho de reserva",
+"O básico pra kitchenette",
+"Lista do churrasco combinada"
+]
+},
+{
+"tipo": "cta",
+"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp",
+"rotulo": "Mala pronta?",
+"titulo": "Agora só falta a reserva",
+"itens": [
+"Reserve direto no site",
+"10% de desconto garantido",
+"link na bio"
+]
+}
+]
