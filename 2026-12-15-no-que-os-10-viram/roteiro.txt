@@ -1,0 +1,23 @@
+REEL · Ter 15/12 · Reserva direta: no que os 10% viram · função: conversão
+Arquivo: reel.mp4 (1080x1920, H.264, 20 s, sem música: adicionar um áudio em alta no app). Capa: 01-capa.jpg.
+Fotos: site oficial (estrutura-real-54, sabores-do-rosa, lagoa-de-ibiraquera, apto-triplo-conforto-1, cafe-da-manha-real-3, estrutura-real-50). Nenhuma com cara de IA.
+Ângulo novo em relação a 17/11 (mesmo quarto, 10% mais barato), 24/11 (Natal e Réveillon), 01/12 (3 perguntas antes de reservar) e 08/12 (Carnaval em 4 dias): em vez de explicar o desconto, o Reel mostra em que os 10% economizados podem virar na viagem.
+
+0,0-2,6 s   Deck, piscina e prédios — "Os 10% que você economiza viram isso:" / reservando a pousada direto no site   [GANCHO]
+2,6-5,4 s   Prato de restaurante do Rosa — "Um jantar a mais no Rosa" / o centrinho fica a 1,3 km   [IDENTIFICAÇÃO]
+5,4-8,2 s   Lagoa de Ibiraquera — "Uma tarde na Lagoa de Ibiraquera" / a lagoa de água salobra   [EXPERIÊNCIA]
+8,2-11,0 s  Kitchenette do Apto Triplo Conforto — "As compras da kitchenette" / a maioria das acomodações tem   [EXPERIÊNCIA]
+11,0-13,8 s Cesta do café — "E a cesta das 9h?" / essa já é cortesia da casa   [DESEJO]
+13,8-16,6 s Piscina e deck iluminados à noite — "Ou mais uma noite na Aurema" / o mesmo quarto, sem intermediário   [DESEJO]
+16,6-20,0 s Tela verde — "Reserve direto no site" / 10% de desconto garantido / link na bio · @pousadaaurema   [CONVERSÃO]
+
+Texto alternativo da capa: Deck de madeira, piscina azul e os prédios de tijolo da Pousada Aurema num dia de sol, com o título "Os 10% que você economiza viram isso:".
+
+STORIES · Ter 15/12 · postar ao longo do dia, depois do Reel. Figurinhas no espaço vazio embaixo do texto.
+1  story-1.jpg  Prato de restaurante. "Sobrou 10% da viagem. Vai pra onde?" Figurinha: ENQUETE — Jantar a mais / Noite a mais.
+2  story-2.jpg  Deck e piscina. "Reservando pelo site, o desconto é de..." Figurinha: TESTE — 5% / 10% / 15% (correta: 10%).
+3  story-3.jpg  Sala do Apto Premium. Resposta "10%, garantido, reservando direto no site da pousada." + "No Reel de hoje: no que os 10% viram". Figurinha: compartilhar o Reel de hoje por cima.
+4  story-4.jpg  Cesta do café. "Ficou alguma dúvida sobre reservar pelo site?" Figurinha: CAIXA DE PERGUNTAS.
+5  story-5.jpg  Fundo verde com a piscina. "Os seus 10% começam aqui." Figurinha: LINK https://auremabooking.com.br (texto "Reservar com 10%").
+
+GOOGLE: terça não tem post do Google (só seg/qua/sex).

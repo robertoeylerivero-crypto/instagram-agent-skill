@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/site/fotos",
+ "telas": [
+  {"foto": "sabores-do-rosa.webp", "foto_h": 640, "selo": "ENQUETE", "rotulo": "Terça no Rosa",
+   "titulo": "Sobrou 10% da viagem. Vai pra onde?", "texto": "Vota aí: um jantar a mais ou uma noite a mais?"},
+  {"foto": "estrutura-real-54.DxznSkK1_ZudBYB.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Pousada Aurema",
+   "titulo": "Reservando pelo site, o desconto é de...", "texto": "Chuta no teste: 5%, 10% ou 15%."},
+  {"foto": "apto-premium-1.webp", "foto_h": 560, "selo": "REEL NOVO", "rotulo": "Reserva direta",
+   "resposta_rotulo": "RESPOSTA", "resposta": "10%, garantido, reservando direto no site da pousada.",
+   "titulo": "No Reel de hoje: no que os 10% viram", "texto": "Jantar, lagoa, mercado ou mais uma noite."},
+  {"foto": "cafe-da-manha-real-3.webp", "foto_h": 640, "selo": "CAIXA DE PERGUNTAS", "rotulo": "Reserva direta",
+   "titulo": "Ficou alguma dúvida sobre reservar pelo site?", "texto": "Manda aqui. A gente responde em português, inglês ou espanhol."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Férias no Rosa",
+   "titulo": "Os seus 10% começam aqui", "texto": "Toca no link e reserve pelo site. Dúvidas no WhatsApp (48) 99100-8134."}
+ ]}
