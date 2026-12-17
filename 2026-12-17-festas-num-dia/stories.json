@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos",
+ "telas": [
+  {"foto": "estrutura-real-51.webp", "foto_h": 700, "selo": "ENQUETE", "rotulo": "Festa em família",
+   "titulo": "Aniversário: em casa ou fora da cidade?", "texto": "Vota aí embaixo: em casa / num lugar com piscina."},
+  {"foto": "estrutura-real-56.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Espaço de eventos da Aurema",
+   "titulo": "Quantas pessoas cabem no espaço?", "texto": "Chuta no teste: 20, 40 ou 80."},
+  {"foto": "post-capa.jpg", "foto_h": 620, "selo": "POST NOVO", "rotulo": "Festas no Rosa",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Até 40 pessoas, das 10h às 18h.",
+   "titulo": "5 festas que cabem num dia na Praia do Rosa", "texto": "Toca no post e manda pra quem está organizando."},
+  {"foto": "estrutura-real-55.webp", "foto_h": 640, "selo": "CAIXINHA", "rotulo": "Toca do Cubano",
+   "titulo": "Qual festa você faria aqui?", "texto": "Conta na caixinha: aniversário, chá de bebê, despedida..."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "verde": true, "selo": "ORÇAMENTO", "rotulo": "Eventos e hospedagem",
+   "titulo": "Orçamento do espaço pelo WhatsApp", "texto": "(48) 99100-8134. Hospedagem direto no site, com 10% de desconto: toca no link."}
+ ]}
