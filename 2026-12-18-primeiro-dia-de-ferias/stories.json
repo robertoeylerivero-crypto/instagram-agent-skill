@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos",
+ "telas": [
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "selo": "ENQUETE", "rotulo": "Sexta-feira, 18/12",
+   "titulo": "Suas férias já começaram?", "texto": "Vota aí: já começaram / ainda falta."},
+  {"foto": "diferenciais-piscina.webp", "foto_h": 700, "selo": "TESTE", "rotulo": "Piscina com deck",
+   "titulo": "Até que horas a piscina fica aberta aqui?", "texto": "Chuta no teste: 18h, 20h ou 22h."},
+  {"foto": "estrutura-real-50.webp", "foto_h": 560, "selo": "REEL NOVO", "rotulo": "Pousada Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Das 9h às 20h. Dá pra voltar da praia e ainda dar um mergulho.",
+   "titulo": "O primeiro dia de férias no Rosa, no Reel de hoje", "texto": "Manda pra quem ainda está trabalhando."},
+  {"foto": "praia-do-rosa.webp", "foto_h": 640, "selo": "CAIXA DE PERGUNTAS", "rotulo": "Férias de verão",
+   "titulo": "Qual vai ser seu primeiro programa?", "texto": "Conta na caixinha: praia, piscina, churrasco ou nada?"},
+  {"foto": "estrutura-real-56.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Verão no Rosa",
+   "titulo": "Seu primeiro dia de férias começa no site", "texto": "10% de desconto reservando direto. Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}

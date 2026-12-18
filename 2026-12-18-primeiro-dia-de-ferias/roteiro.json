@@ -1,0 +1,47 @@
+{
+ "fotos_dir": "/home/claude/fotos",
+ "cenas": [
+  {
+   "foto": "hero-piscina-deck-praia-do-rosa.webp",
+   "titulo": "Fechou o notebook?|Amanhã é assim:",
+   "sub": "primeiro dia de férias no Rosa",
+   "dur": 2.6
+  },
+  {
+   "foto": "cafe-da-manha-real-3.webp",
+   "titulo": "9h: no lugar do e-mail,|a cesta",
+   "sub": "café da manhã, cortesia da casa",
+   "dur": 2.8
+  },
+  {
+   "foto": "diferenciais-piscina.webp",
+   "titulo": "10h: a única reunião|é na piscina",
+   "sub": "aberta das 9h às 20h",
+   "dur": 2.8
+  },
+  {
+   "foto": "praia-do-rosa.webp",
+   "titulo": "Tarde de praia,|sem relógio",
+   "sub": "o centrinho do Rosa fica a 1,3 km",
+   "dur": 2.8
+  },
+  {
+   "foto": "estrutura-real-55.webp",
+   "titulo": "Ping-pong valendo nada",
+   "sub": "e revanche no pebolim",
+   "dur": 2.8
+  },
+  {
+   "foto": "estrutura-real-50.webp",
+   "titulo": "Noite: churrasco|sem pauta",
+   "sub": "churrasqueira agendada na recepção",
+   "dur": 2.8
+  }
+ ],
+ "cta": {
+  "titulo": "Reserve direto no site",
+  "sub": "10% de desconto garantido",
+  "rodape": "link na bio · @pousadaaurema",
+  "dur": 3.4
+ }
+}
