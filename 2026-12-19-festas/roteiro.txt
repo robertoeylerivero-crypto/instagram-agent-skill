@@ -1,0 +1,28 @@
+STORIES DO DIA - sábado, 19/12/2026 (apoio ao carrossel "Ainda dá tempo de passar as festas na Praia do Rosa")
+Sequência de aproximação: enquete -> teste -> post novo -> caixinha -> reserva direta.
+
+1) story-1.jpg | ENQUETE
+   Cena: piscina com deck.
+   Texto: "Natal deste ano: em casa ou na praia?"
+   Figurinha: Enquete "Em casa" / "Na Praia do Rosa".
+
+2) story-2.jpg | TESTE
+   Cena: vista do alto da pousada.
+   Texto: "Quanto o centrinho do Rosa fica daqui?"
+   Figurinha: Teste com 3 opções: 1,3 km (certa) / 5 km / 10 km.
+
+3) story-3.jpg | POST NOVO
+   Cena: deck, piscina e prédio da pousada.
+   Resposta do teste: "Cerca de 1,3 km, pela estrada principal."
+   Texto: "As festas na Praia do Rosa, no post de hoje"
+   Figurinha: compartilhar o carrossel de hoje por cima da tela (ou figurinha de menção ao post).
+
+4) story-4.jpg | CAIXINHA
+   Cena: piscina vista do alto, fim de tarde.
+   Texto: "O que não pode faltar na sua virada?"
+   Figurinha: Caixa de perguntas "Conta aqui".
+
+5) story-5.jpg | RESERVA DIRETA (fundo verde)
+   Cena: sala de apartamento com kitchenette.
+   Texto: "Natal e Réveillon direto pelo site" / 10% de desconto reservando direto.
+   Figurinha: Link para https://auremabooking.com.br ("Reservar com 10%").

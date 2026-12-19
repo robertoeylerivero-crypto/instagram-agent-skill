@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos",
+ "telas": [
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 680, "selo": "ENQUETE", "rotulo": "Sábado, 19/12",
+   "titulo": "Natal deste ano: em casa ou na praia?", "texto": "Vota aí embaixo: em casa / na Praia do Rosa."},
+  {"foto": "estrutura-real-56.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Pousada Aurema, em Ibiraquera",
+   "titulo": "Quanto o centrinho do Rosa fica daqui?", "texto": "Chuta no teste: 1,3 km, 5 km ou 10 km."},
+  {"foto": "estrutura-real-54.webp", "foto_h": 600, "selo": "POST NOVO", "rotulo": "Natal e Réveillon no Rosa",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Cerca de 1,3 km, pela estrada principal.",
+   "titulo": "As festas na Praia do Rosa, no post de hoje", "texto": "Toca no post e marca quem vai passar a virada com você."},
+  {"foto": "estrutura-real-58.webp", "foto_h": 640, "selo": "CAIXINHA", "rotulo": "Virada do ano",
+   "titulo": "O que não pode faltar na sua virada?", "texto": "Conta na caixinha: praia, churrasco, piscina, a família toda junta..."},
+  {"foto": "apto-premium-1.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Festas no Rosa",
+   "titulo": "Natal e Réveillon direto pelo site", "texto": "10% de desconto reservando direto. Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
