@@ -1,0 +1,74 @@
+[
+ {
+  "tipo": "capa",
+  "foto": "apto-master-1.DdCtHe5R_Zmi4dw.webp",
+  "fy": 1.0,
+  "tag": "Dica de viagem · Dia nublado",
+  "titulo": "Choveu no Rosa?",
+  "sub": "4 planos pro dia nublado do verão. Salva pra não passar a tarde olhando a janela.",
+  "titulo_px": 112
+ },
+ {
+  "tipo": "interno",
+  "foto": "estrutura-real-55.S6Vll5q2_Z1coWqg.webp",
+  "rotulo": "1 · Na sala de jogos",
+  "titulo": "Torneio de ping-pong e pebolim",
+  "texto": "Monta a chave com a turma ou com as crianças. Quem perder escolhe o filme da noite.",
+  "foto_h": 700
+ },
+ {
+  "tipo": "interno",
+  "foto": "suite-master-standar-1.DAuCm6Vj_xhtDw.webp",
+  "rotulo": "2 · Na kitchenette",
+  "titulo": "Almoço feito sem pressa",
+  "texto": "A maioria das acomodações tem kitchenette. Dia cinza é dia de cozinhar junto e almoçar tarde.",
+  "foto_h": 700
+ },
+ {
+  "tipo": "interno",
+  "foto": "centrinho-do-rosa.Dhv1aO9-_Z251xu4.webp",
+  "rotulo": "3 · No centrinho",
+  "titulo": "Volta pelo centrinho do Rosa",
+  "texto": "Fica a poucos minutos de carro da pousada. Dá pra almoçar fora, passear e voltar se a chuva apertar.",
+  "foto_h": 660
+ },
+ {
+  "tipo": "interno",
+  "foto": "hero-praia-do-rosa.CRWo4Df5_Drwqn.webp",
+  "rotulo": "4 · No sofá, com o celular",
+  "titulo": "Montar o roteiro dos próximos dias",
+  "texto": "No blog do site tem guia de praias, trilhas e restaurantes. Separa os do primeiro dia de sol.",
+  "foto_h": 640
+ },
+ {
+  "tipo": "interno",
+  "foto": "praia-do-rosa-mirante.Dr9zcYjw_Q4C0R.webp",
+  "rotulo": "Um cuidado",
+  "titulo": "Trilha fica pro dia de sol",
+  "texto": "Com chuva, terra e pedra ficam escorregadias. Guarde a trilha pro dia seguinte e saia cedo.",
+  "foto_h": 700
+ },
+ {
+  "tipo": "resumo",
+  "rotulo": "Resumo pra print",
+  "titulo": "Dia nublado no Rosa",
+  "itens": [
+   "Torneio de ping-pong e pebolim",
+   "Almoço sem pressa na kitchenette",
+   "Uma volta pelo centrinho",
+   "Roteiro dos próximos dias",
+   "Trilha só com tempo firme"
+  ]
+ },
+ {
+  "tipo": "cta",
+  "foto": "estrutura-real-54.DxznSkK1_ZudBYB.webp",
+  "rotulo": "Chuva ou sol",
+  "titulo": "Tem plano pros dois aqui",
+  "itens": [
+   "Reserve direto no site",
+   "10% de desconto garantido",
+   "link na bio"
+  ]
+ }
+]

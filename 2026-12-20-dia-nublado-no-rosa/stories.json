@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/car/fotos",
+ "telas": [
+  {"foto": "suite-master-confort-1.D1cGj7Lv_Z2rlX62.webp", "foto_h": 700, "selo": "ENQUETE", "rotulo": "Domingo de verão",
+   "titulo": "Amanheceu nublado na viagem. Você...", "texto": "Fica de boa na pousada ou sai mesmo assim?"},
+  {"foto": "praia-do-rosa-mirante.Dr9zcYjw_Q4C0R.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Trilha no Rosa",
+   "titulo": "Trilha com chuva é boa ideia?", "texto": "Sim ou não? Chuta no teste."},
+  {"foto": "estrutura-real-55.S6Vll5q2_Z1coWqg.webp", "foto_h": 560, "selo": "POST NOVO", "rotulo": "Pousada Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Não. Com chuva, terra e pedra ficam escorregadias. Trilha fica pro dia de sol.",
+   "titulo": "Os 4 planos pro dia cinza tão no post de hoje", "texto": "Salva pra viagem."},
+  {"foto": "apto-triplo-conforto-1.7rMX79ks_2gKC3J.webp", "foto_h": 640, "selo": "CAIXA DE PERGUNTAS", "rotulo": "Dia de chuva",
+   "titulo": "Qual é o seu plano de dia chuvoso?", "texto": "Conta na caixinha: a gente junta as melhores ideias."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Chuva ou sol",
+   "titulo": "Tem plano pros dois aqui", "texto": "10% de desconto reservando pelo site. Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
