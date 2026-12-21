@@ -1,0 +1,35 @@
+STORIES · Seg 21/12 · O verão começa hoje: o que você quer saber antes de vir pro Rosa? · função: confiança (localização)
+Peça do dia (segunda, sem tema no calendário, que terminou em 27/11): só Stories com caixa de perguntas, sem post no feed. Postar entre 11h e 12h, HOJE (21/12 é o início do verão).
+Ângulo novo em relação às segundas anteriores (23/11 caixa de perguntas, 30/11 mito ou verdade, 07/12 quiz, 14/12 dúvidas de fim de ano):
+dúvidas sobre a REGIÃO para quem vem pela primeira vez (praia, lagoa, Rosa Norte, como circular), com teste e resposta antes da caixinha.
+Fotos: site oficial (praia-do-rosa, lagoa-de-ibiraquera, rosa-norte, hero-praia-do-rosa [vista aérea da pousada], hero-piscina-deck-praia-do-rosa).
+Nenhuma com cara de IA. As fotos da região são pequenas no site (420 px), ficam um pouco suaves na tela cheia: se tiver fotos suas da Lagoa ou da Rosa Norte, troque.
+Figurinhas vão no espaço vazio embaixo do texto de cada tela (entre y≈1180 e y≈1650).
+
+1  story-1.jpg  Praia do Rosa vista do alto. Selo O VERÃO COMEÇA HOJE. "O que você quer saber antes de vir pro Rosa?"
+   Hoje a gente responde as dúvidas sobre a região: praia, lagoa, centrinho e como circular.
+   Figurinha: ENQUETE "Já veio pro Rosa?" — Já vim / Vai ser a 1ª vez.
+2  story-2.jpg  Lagoa de Ibiraquera. Selo TESTE RÁPIDO. "A água da Lagoa de Ibiraquera é..."
+   Vota aí. A resposta está no próximo story.
+   Figurinha: TESTE com 3 opções — Doce / Salobra (marcar como certa) / Salgada.
+3  story-3.jpg  Rosa Norte. Selo RESPOSTA + caixa "Lagoa de Ibiraquera: salobra, é água doce misturada com a do mar."
+   "Onda ou água calma?" Os dois. O mar da Rosa Norte tem onda, é ponto de surf. A água calma fica na piscina natural, entre as pedras.
+   Figurinha: ENQUETE "Seu tipo de mar:" — Com onda / Água calma.
+4  story-4.jpg  Vista aérea da pousada. Selo CAIXA DE PERGUNTAS. "Pergunta pra quem está aqui todo dia"
+   A Aurema fica em Ibiraquera, a cerca de 1,3 km do centrinho do Rosa. Manda sua dúvida que a gente responde aqui.
+   Figurinha: CAIXA DE PERGUNTAS "O que você quer saber do Rosa?"
+5  story-5.jpg  Fundo verde, deck e piscina. Selo RESERVA DIRETA. "Seu verão no Rosa com 10% de desconto"
+   Reservando direto no site. Toca no link ou chama no WhatsApp (48) 99100-8134.
+   Figurinha: LINK https://auremabooking.com.br (texto "Reservar com 10%").
+
+DEPOIS: responder as perguntas da caixa ao longo da semana (1 pergunta por tela). Quem votar "Vai ser a 1ª vez" ou mandar pergunta merece resposta no Direct.
+Respostas prontas (só fatos confirmados; para outros fatos da região, conferir auremabooking.com.br/blog/ antes):
+- Localização: Ibiraquera, na estrada principal, a cerca de 1,3 km do centrinho da Praia do Rosa (a pousada NÃO fica no centrinho).
+- Lagoa de Ibiraquera: água salobra. Rosa Norte: ondas, ponto de surf; água calma na piscina natural entre as pedras. Praia do Ouvidor: acesso de carro.
+- Carro: estacionamento gratuito com portão eletrônico, até 2 veículos por acomodação.
+- Café da manhã: cortesia da casa, numa cesta por volta das 9h. Não faz parte da reserva.
+- Horários: check-in 15h, check-out 12h. Piscina das 9h às 20h. Churrasqueira mediante agendamento na recepção.
+- Idiomas: português, inglês e espanhol.
+- Preço/disponibilidade: no site (link na bio), 10% de desconto reservando direto, ou WhatsApp (48) 99100-8134.
+
+GOOGLE (segunda): gbp.txt ("O verão começou: guia rápido para a primeira vez na Praia do Rosa", 969 caracteres) + gbp-foto.jpg (sala de jogos no deck com a piscina ao fundo, 1024x768).
