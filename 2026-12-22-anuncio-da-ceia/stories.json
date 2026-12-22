@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/site/fotos",
+ "telas": [
+  {"foto": "hero-praia-do-rosa.CRWo4Df5_Drwqn.webp", "foto_h": 640, "selo": "ENQUETE", "rotulo": "Natal em família",
+   "titulo": "Já sabe onde a família passa janeiro?", "texto": "Vota aí. Tem gente que decide na ceia."},
+  {"foto": "apto-premium-1.B2iClwy-_1z4An1.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Pousada Aurema",
+   "titulo": "Os apartamentos Premium e Master têm quantos quartos?", "texto": "Chuta no teste: 1, 2 ou 3."},
+  {"foto": "estrutura-real-55.S6Vll5q2_Z1coWqg.webp", "foto_h": 560, "selo": "REEL NOVO", "rotulo": "Férias em família",
+   "resposta_rotulo": "RESPOSTA", "resposta": "2 quartos, pra família ficar junta.",
+   "titulo": "No Reel de hoje: o anúncio da ceia", "texto": "Manda pra quem vai junto em janeiro."},
+  {"foto": "cafe-da-manha-real-3.D6k2hb_H_X3NIc.webp", "foto_h": 640, "selo": "CAIXA DE PERGUNTAS", "rotulo": "Antes de fechar a viagem",
+   "titulo": "O que a família quer saber antes de vir?", "texto": "Manda aqui. A gente responde em português, inglês ou espanhol."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Janeiro no Rosa",
+   "titulo": "Janeiro no Rosa com 10% de desconto", "texto": "Toca no link e reserve pelo site. Dúvidas no WhatsApp (48) 99100-8134."}
+ ]}
