@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos-dia",
+ "telas": [
+  {"foto": "praia-do-rosa.jpg", "foto_h": 700, "selo": "ENQUETE", "rotulo": "Verão na Praia do Rosa",
+   "titulo": "Na Praia do Rosa, você é do Sul ou do Norte?", "texto": "Vota aí embaixo."},
+  {"foto": "rosa-norte.webp", "foto_h": 620, "selo": "TESTE", "rotulo": "Rosa Norte",
+   "titulo": "Onde fica a água calma na Rosa Norte?", "texto": "Chuta no teste: no mar aberto, na piscina natural ou na lagoa."},
+  {"foto": "post-capa-quadro.jpg", "foto_h": 560, "selo": "POST NOVO", "rotulo": "Os 3 lados do Rosa",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Na piscina natural, entre as pedras.",
+   "titulo": "O mar da Rosa Norte é dos surfistas", "texto": "Rosa Sul, Rosa Norte e Lagoa do Meio: o guia está no post."},
+  {"foto": "estrutura-real-54.webp", "foto_h": 640, "selo": "PERTINHO", "rotulo": "Pousada Aurema",
+   "titulo": "A Aurema fica em Ibiraquera", "texto": "A 1,3 km do centrinho do Rosa. Qual lado da praia você quer conhecer primeiro? Manda na caixinha."},
+  {"foto": "hero-piscina.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Verão no Rosa",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
