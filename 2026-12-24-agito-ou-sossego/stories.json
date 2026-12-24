@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos-dia",
+ "telas": [
+  {"foto": "centrinho-do-rosa.webp", "foto_h": 680, "selo": "ENQUETE", "rotulo": "Viagem com a turma",
+   "titulo": "Na viagem com a turma, você é do agito ou do sossego?", "texto": "Vota aí embaixo."},
+  {"foto": "estrutura-real-53.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Pra quem vai de carro",
+   "titulo": "Quantos carros cabem por acomodação na Aurema?", "texto": "Chuta no teste: 1, 2 ou 3."},
+  {"foto": "estrutura-real-54.webp", "foto_h": 600, "selo": "POST NOVO", "rotulo": "Agito e sossego",
+   "resposta_rotulo": "RESPOSTA", "resposta": "2 carros, de graça, com portão eletrônico.",
+   "titulo": "Cada um no seu carro, sem briga por vaga", "texto": "O guia da turma dividida está no post de hoje."},
+  {"foto": "estrutura-real-55.webp", "foto_h": 640, "selo": "SUA TURMA", "rotulo": "Sala de jogos",
+   "titulo": "Quem da sua turma é o primeiro a pedir revanche?", "texto": "Conta na caixinha. E feliz Natal pra você e pros seus."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Janeiro no Rosa",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
