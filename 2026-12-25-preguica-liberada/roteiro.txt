@@ -1,0 +1,28 @@
+REEL · Sex 25/12 (Natal) · Um dia na Aurema: "Dia 25: preguiça liberada. E se durasse a semana?" · função: experiência
+Arquivo: reel.mp4 (1080x1920, H.264, 20 s, sem música: adicionar um áudio em alta no app). Capa: 01-capa.jpg.
+Fotos: site oficial, sem pessoas (hero-piscina-deck-praia-do-rosa, cafe-da-manha-real-3, diferenciais-piscina, estrutura-real-55, apto-premium-1, estrutura-real-50).
+Ângulo novo: o próprio dia 25 (a preguiça pós-ceia) vira desejo por uma semana assim em janeiro. Diferente de 05/12 (Natal de chinelo), 11/12 (três gerações) e 18/12 (primeiro dia de férias).
+
+0,0-2,6 s   Piscina com deck — "Dia 25: preguiça liberada. / E se durasse a semana?" / um dia na Aurema, Praia do Rosa   [GANCHO]
+2,6-5,4 s   Cesta do café — "9h: o café vem até a sua porta" / na cesta, cortesia da casa   [IDENTIFICAÇÃO]
+5,4-8,2 s   Piscina com agave — "Manhã inteira na piscina" / aberta das 9h às 20h   [EXPERIÊNCIA]
+8,2-11,0 s  Ping-pong e pebolim — "Perdeu no amigo secreto? / Revanche no ping-pong" / e no pebolim   [EXPERIÊNCIA]
+11,0-13,8 s Apto Premium — "Família junta, cada um no seu quarto" / apartamento com 2 quartos   [DESEJO]
+13,8-16,6 s Piscina iluminada — "À noite, churrasco com quem você ama" / churrasqueira agendada na recepção   [DESEJO]
+16,6-20,0 s Tela verde — "Janeiro no Rosa? Reserve direto no site" / 10% de desconto garantido / link na bio · @pousadaaurema   [CONVERSÃO]
+
+Texto alternativo da capa: Deck de madeira em degraus com a piscina da Pousada Aurema ao fundo, palmeiras e céu azul, com o título "Dia 25: preguiça liberada. E se durasse a semana?".
+
+STORIES · Sex 25/12 · postar ao longo do dia, depois do Reel. Figurinhas no espaço vazio embaixo do texto (y≈1350 a 1680).
+1  story-1.jpg  Deck e piscina. FELIZ NATAL. "Hoje é dia de não fazer nada. E você, como está?"
+   Figurinha: ENQUETE — "No sofá" / "Ainda na ceia".
+2  story-2.jpg  Cesta do café. TESTE. "A cesta do café chega na porta que horas?"
+   Figurinha: TESTE — 8h / 9h (certa) / 10h.
+3  story-3.jpg  Piscina com agave. REEL NOVO + RESPOSTA "Por volta das 9h, cortesia da casa." "Depois é piscina até cansar."
+   Figurinha: compartilhar o Reel de hoje por cima.
+4  story-4.jpg  Ping-pong e pebolim. CAIXINHA. "Quem da sua família merece uma revanche no ping-pong?"
+   Figurinha: CAIXA DE PERGUNTAS "Marca o nome aqui".
+5  story-5.jpg  Fundo verde, deck e piscina. RESERVA DIRETA. "10% de desconto reservando pelo site"
+   Figurinha: LINK https://auremabooking.com.br (texto "Reservar com 10%").
+
+GOOGLE (sexta): gbp.txt ("Feliz Natal: um dia típico na Aurema para planejar janeiro", 998 caracteres) + gbp-foto.jpg (deck e piscina com os blocos de tijolo ao fundo, 1024x768).

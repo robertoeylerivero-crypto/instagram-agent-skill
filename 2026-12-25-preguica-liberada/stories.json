@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos",
+ "telas": [
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "selo": "FELIZ NATAL", "rotulo": "Dia 25",
+   "titulo": "Hoje é dia de não fazer nada. E você, como está?", "texto": "Conta pra gente na enquete aí embaixo."},
+  {"foto": "cafe-da-manha-real-3.webp", "foto_h": 700, "selo": "TESTE", "rotulo": "Na Aurema",
+   "titulo": "A cesta do café chega na porta que horas?", "texto": "Chuta: 8h, 9h ou 10h. A resposta vem no próximo story."},
+  {"foto": "diferenciais-piscina.webp", "foto_h": 600, "selo": "REEL NOVO", "rotulo": "Um dia na Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Por volta das 9h, cortesia da casa.",
+   "titulo": "Depois é piscina até cansar", "texto": "O dia inteiro está no Reel de hoje."},
+  {"foto": "estrutura-real-55.webp", "foto_h": 640, "selo": "CAIXINHA", "rotulo": "Sala de jogos",
+   "titulo": "Quem da sua família merece uma revanche no ping-pong?", "texto": "Marca aqui na caixinha."},
+  {"foto": "estrutura-real-54.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Janeiro no Rosa",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
