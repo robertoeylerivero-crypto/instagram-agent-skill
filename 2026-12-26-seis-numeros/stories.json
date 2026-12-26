@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/reel/fotos",
+ "telas": [
+  {"foto": "estrutura-real-54.DxznSkK1_ZTNPIK.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Antes de vir pro Rosa",
+   "titulo": "Que horas é o check-in na Aurema?", "texto": "Chuta: 12h, 14h ou 15h. A resposta vem no próximo story."},
+  {"foto": "apto-premium-1.B2iClwy-_1z4An1.webp", "foto_h": 620, "selo": "REEL NOVO", "rotulo": "6 números da Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "A partir das 15h. O check-out é às 12h.",
+   "titulo": "Os outros 5 números estão no Reel de hoje", "texto": "Salva pra conferir no dia da viagem."},
+  {"foto": "estrutura-real-53.BV2lMvqf_1HxYwd.webp", "foto_h": 680, "selo": "ENQUETE", "rotulo": "Viagem pro Rosa",
+   "titulo": "Vocês vêm de carro ou de ônibus?", "texto": "Aqui o estacionamento é grátis, com portão eletrônico, pra até 2 carros por acomodação."},
+  {"foto": "estrutura-real-50.DmPYwf1v_1vmr8a.webp", "foto_h": 620, "selo": "CAIXINHA", "rotulo": "Réveillon chegando",
+   "titulo": "O que mais você quer saber antes de vir?", "texto": "Pergunta na caixinha que a gente responde nos stories."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp", "foto_h": 620, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Verão no Rosa",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
