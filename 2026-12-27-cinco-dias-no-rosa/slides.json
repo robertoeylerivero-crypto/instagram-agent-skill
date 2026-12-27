@@ -1,0 +1,69 @@
+[
+{
+"tipo": "capa",
+"foto": "rosa-norte.BezOZuSD.jpg",
+"tag": "Dica de viagem · Praia do Rosa",
+"titulo": "5 dias no Rosa, um lugar por dia",
+"titulo_px": 128,
+"sub": "O roteiro pra janeiro, sem correria. Salva e manda pra quem vai junto."
+},
+{
+"tipo": "interno",
+"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp",
+"rotulo": "Dia 1 · Chegada",
+"titulo": "Carro guardado, mergulho e jantar no centrinho",
+"texto": "Check-in a partir das 15h. O carro fica no estacionamento gratuito, com portão eletrônico. Mergulho na piscina, que vai até as 20h, e jantar no centrinho do Rosa."
+},
+{
+"tipo": "interno",
+"foto": "piscina-natural.CW5SP2eQ_27KbvW.webp",
+"rotulo": "Dia 2 · Rosa Norte",
+"titulo": "Onda de um lado, piscina natural do outro",
+"texto": "A uns 5 minutos de carro. A Rosa Norte é de surf; a água calma fica entre as pedras. Vá com maré baixa e mar calmo, e chegue cedo."
+},
+{
+"tipo": "interno",
+"foto": "praia-do-ouvidor.BXswetin_1SOIzy.webp",
+"rotulo": "Dia 3 · Praia do Ouvidor",
+"titulo": "O carro para perto da areia",
+"texto": "A uns 10 minutos, já em Garopaba. A estrutura na areia é mínima: leve água, lanche e guarda-sol. No verão, as vagas acabam cedo."
+},
+{
+"tipo": "interno",
+"foto": "lagoa-de-ibiraquera.BSHU_emg_LDJaR.webp",
+"rotulo": "Dia 4 · Lagoa de Ibiraquera",
+"titulo": "Água lisa e o pôr do sol na lagoa",
+"texto": "Rasa e de água salobra, a uns 2 minutos da pousada. De dia tem stand up e kitesurf. No fim da tarde, o sol se põe refletido na água."
+},
+{
+"tipo": "interno",
+"foto": "estrutura-real-55.S6Vll5q2_Z1coWqg.webp",
+"rotulo": "Dia 5 · Dia de pousada",
+"titulo": "Hoje ninguém pega o carro",
+"texto": "A cesta do café chega por volta das 9h, cortesia da casa. Depois é piscina, ping-pong e pebolim. À noite, churrasco (é só agendar na recepção)."
+},
+{
+"tipo": "resumo",
+"rotulo": "Resumo pra print",
+"titulo": "Seus 5 dias no Rosa",
+"itens": [
+"Chegada, piscina e jantar no centrinho",
+"Rosa Norte e a piscina natural",
+"Praia do Ouvidor, saindo cedo",
+"Pôr do sol na Lagoa de Ibiraquera",
+"Dia de pousada, sem carro"
+]
+},
+{
+"tipo": "cta",
+"foto": "estrutura-real-54.DxznSkK1_ZudBYB.webp",
+"foto_h": 500,
+"rotulo": "Salva pro verão",
+"titulo": "Cinco dias, uma base só: a Aurema",
+"itens": [
+"Reserve direto no site",
+"10% de desconto",
+"link na bio"
+]
+}
+]

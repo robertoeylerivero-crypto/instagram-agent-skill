@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos-site",
+ "telas": [
+  {"foto": "hero-praia-do-rosa.CRWo4Df5_Drwqn.webp", "foto_h": 640, "selo": "ENQUETE", "rotulo": "Verão no Rosa",
+   "titulo": "Quantos dias vocês vão ficar no Rosa?", "texto": "Um fim de semana ou 5 dias ou mais? Vota aí."},
+  {"foto": "piscina-natural.CW5SP2eQ_27KbvW.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Dia 2 do roteiro",
+   "titulo": "Na Rosa Norte, onde fica a água calma?", "texto": "No mar ou na piscina natural? A resposta vem no próximo story."},
+  {"foto": "lagoa-de-ibiraquera.BSHU_emg_LDJaR.webp", "foto_h": 620, "selo": "POST NOVO", "rotulo": "5 dias no Rosa",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Na piscina natural, entre as pedras. O mar ali é de surf.",
+   "titulo": "Os 5 dias do roteiro estão no post de hoje", "texto": "Salva e manda pra quem vai junto."},
+  {"foto": "praia-do-ouvidor.BXswetin_1SOIzy.webp", "foto_h": 640, "selo": "CAIXINHA", "rotulo": "Monta o seu",
+   "titulo": "Que lugar não pode faltar no seu roteiro?", "texto": "Conta na caixinha. A gente responde nos stories."},
+  {"foto": "estrutura-real-54.DxznSkK1_ZudBYB.webp", "foto_h": 620, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "A base dos 5 dias",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
