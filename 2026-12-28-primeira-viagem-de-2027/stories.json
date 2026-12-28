@@ -1,0 +1,20 @@
+{
+ "fotos_dir": "/home/claude/fotos-site",
+ "telas": [
+  {"foto": "estrutura-real-56.BvfT8Ce6_ZEy72q.webp", "foto_h": 560, "selo": "FALTAM 3 DIAS PRA 2027",
+   "rotulo": "Primeira viagem do ano", "titulo": "Sua primeira viagem de 2027 já tem data?",
+   "texto": "Hoje é dia de isso ou aquilo. Vota nas próximas telas e, no fim, manda a sua pergunta."},
+  {"foto": "estrutura-real-50.DmPYwf1v_1vmr8a.webp", "foto_h": 560, "selo": "ISSO OU AQUILO",
+   "rotulo": "Na pousada", "titulo": "Piscina de manhã ou no fim da tarde?",
+   "texto": "Aqui dá pras duas: a piscina com deck abre às 9h e fecha às 20h."},
+  {"foto": "apto-triplo-conforto-1.7rMX79ks_2gKC3J.webp", "foto_h": 560, "selo": "ISSO OU AQUILO",
+   "rotulo": "Na hora de comer", "titulo": "Cozinhar na pousada ou jantar no centrinho?",
+   "texto": "A maioria das acomodações tem kitchenette. E o centrinho do Rosa fica a cerca de 1,3 km."},
+  {"foto": "estrutura-real-55.S6Vll5q2_Z1coWqg.webp", "foto_h": 560, "selo": "CAIXA DE PERGUNTAS",
+   "rotulo": "Sua vez", "titulo": "O que falta saber pra fechar a viagem?",
+   "texto": "Manda na caixinha. A gente responde aqui nos Stories, uma por uma."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp", "foto_h": 600, "verde": true, "selo": "RESERVA DIRETA",
+   "rotulo": "2027 no Rosa", "titulo": "Primeira viagem do ano com 10% de desconto",
+   "texto": "Reservando direto no site. Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]
+}
