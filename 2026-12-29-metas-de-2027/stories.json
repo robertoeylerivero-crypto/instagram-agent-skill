@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/site/fotos",
+ "telas": [
+  {"foto": "estrutura-real-56.BvfT8Ce6_ZEy72q.webp", "foto_h": 640, "selo": "FALTAM 2 DIAS", "rotulo": "Metas de 2027",
+   "titulo": "Qual meta de 2027 você cumpre primeiro?", "texto": "Vota aí. A gente conta o resultado amanhã."},
+  {"foto": "estrutura-real-50.DmPYwf1v_1vmr8a.webp", "foto_h": 640, "selo": "TESTE", "rotulo": "Reserva direta",
+   "titulo": "Reservando direto no site, a mesma viagem sai quanto mais barata?", "texto": "Chuta: 5%, 10% ou 15%."},
+  {"foto": "diferenciais-piscina.DnRFjzi2_ZXrwjv.webp", "foto_h": 560, "selo": "REEL NOVO", "rotulo": "Pousada Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "10% de desconto, garantido no site da pousada.",
+   "titulo": "As outras 4 metas estão no Reel de hoje", "texto": "Manda pra quem vai com você pro Rosa."},
+  {"foto": "cafe-da-manha-real-3.D6k2hb_H_X3NIc.webp", "foto_h": 640, "selo": "CAIXA DE PERGUNTAS", "rotulo": "Antes de reservar",
+   "titulo": "O que falta pra sua meta de viagem sair do papel?", "texto": "Pergunta aqui. A gente responde em português, inglês ou espanhol."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Meta 5 cumprida",
+   "titulo": "2027 começa com 10% de desconto", "texto": "Toca no link e reserve pelo site. Dúvidas no WhatsApp (48) 99100-8134."}
+ ]}

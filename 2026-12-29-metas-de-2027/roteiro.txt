@@ -1,0 +1,29 @@
+REEL · Ter 29/12 · Reserva direta: 5 metas de 2027 que você cumpre no Rosa · função: conversão
+Arquivo: reel.mp4 (1080x1920, H.264, 20 s, sem música: adicionar um áudio em alta no app). Capa: 01-capa.jpg.
+Calendário do Claude Docs sem tema para hoje (vai até 27/11): pauta de terça (Reel de reserva direta).
+Fotos: site oficial, sem pessoas, nenhuma com cara de IA (hero-piscina-deck-praia-do-rosa, cafe-da-manha-real-3, diferenciais-piscina, estrutura-real-55, apto-triplo-conforto-1, estrutura-real-50).
+Ângulo novo em relação às terças anteriores (17/11 mesmo quarto 10% mais barato, 24/11 Natal e Réveillon, 01/12 3 perguntas, 08/12 Carnaval, 15/12 no que os 10% viram, 22/12 anúncio da ceia):
+a dois dias da virada, a reserva direta vira a "meta 5" de uma lista de metas de 2027 fáceis de cumprir. Não promete disponibilidade nem preço.
+Gancho testado no hookscore.py (62,6, o melhor de 8 opções; nota calibrada em inglês, só guia).
+
+0,0-2,6 s   Deck e piscina de dia — "5 metas de 2027 / que você cumpre no Rosa" / anota e manda pra quem vai junto   [GANCHO]
+2,6-5,4 s   Cesta do café — "1. Café da manhã sem pressa" / cesta por volta das 9h, cortesia   [IDENTIFICAÇÃO]
+5,4-8,2 s   Piscina com deck — "2. Mais piscina, menos tela" / deck aberto das 9h às 20h   [EXPERIÊNCIA]
+8,2-11,0 s  Ping-pong e pebolim no deck — "3. Desafiar a turma no ping-pong" / e no pebolim, depois do almoço   [EXPERIÊNCIA]
+11,0-13,8 s Kitchenette do Apto Triplo Conforto — "4. Almoço feito na kitchenette" / a maioria das acomodações tem   [DESEJO]
+13,8-16,6 s Piscina e deck iluminados à noite — "5. Pagar 10% menos pela mesma viagem" / reservando direto no site   [CONVERSÃO]
+16,6-20,0 s Tela verde — "Reserve direto no site" / 10% de desconto garantido / link na bio · @pousadaaurema   [CONVERSÃO]
+
+Texto alternativo da capa: Deck de madeira com degraus e a piscina da Pousada Aurema num dia de sol, cercada de coqueiros, com o título "5 metas de 2027 que você cumpre no Rosa".
+
+STORIES · Ter 29/12 · postar ao longo do dia, depois do Reel. Figurinhas no espaço vazio embaixo do texto (y≈1260 a 1680).
+Postar direto no app do Instagram: as figurinhas (enquete, teste, caixa, link) não vão pelo Metricool.
+0  (opcional, nativo) Resultado da enquete de ontem ("Quando você vem pro Rosa?"): print do resultado com "X% vem em janeiro".
+1  story-1.jpg  Vista aérea da pousada. Selo FALTAM 2 DIAS. "Qual meta de 2027 você cumpre primeiro?" Figurinha: ENQUETE — Viajar mais / Descansar de verdade / Gastar menos.
+2  story-2.jpg  Piscina iluminada à noite. Selo TESTE. "Reservando direto no site, a mesma viagem sai quanto mais barata?" Figurinha: TESTE — 5% / 10% / 15% (correta: 10%).
+3  story-3.jpg  Piscina com deck. Resposta "10% de desconto, garantido no site da pousada." + "As outras 4 metas estão no Reel de hoje". Figurinha: compartilhar o Reel de hoje por cima.
+4  story-4.jpg  Cesta do café. "O que falta pra sua meta de viagem sair do papel?" Figurinha: CAIXA DE PERGUNTAS "Pergunta pra Aurema".
+5  story-5.jpg  Fundo verde com deck e piscina. "2027 começa com 10% de desconto". Figurinha: LINK https://auremabooking.com.br (texto "Reservar com 10%").
+
+DEPOIS: na quarta, um story com o resultado da enquete da tela 1.
+GOOGLE: terça não tem post do Google (só seg/qua/sex).
