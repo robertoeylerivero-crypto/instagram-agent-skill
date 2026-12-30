@@ -1,0 +1,69 @@
+[
+ {
+  "tipo": "capa",
+  "foto": "capa-escura.webp",
+  "tag": "Experiência · 1º de janeiro",
+  "titulo": "Dia 1º no Rosa: o roteiro de quem dormiu tarde",
+  "titulo_px": 112,
+  "sub": "Sem despertador, sem pressa e com pôr do sol no fim. Salva e manda pra quem vai junto."
+ },
+ {
+  "tipo": "interno",
+  "foto": "cafe-da-manha-real-3.D6k2hb_H_X3NIc.webp",
+  "rotulo": "Por volta das 9h · No quarto",
+  "titulo": "O café vem até você",
+  "texto": "A cesta do café da manhã chega por volta das 9h, cortesia da casa. Dá pra comer devagar, sem sair do quarto."
+ },
+ {
+  "tipo": "interno",
+  "foto": "diferenciais-piscina.DnRFjzi2_ZXrwjv.webp",
+  "rotulo": "Manhã · Piscina",
+  "titulo": "Um mergulho pra acordar de vez",
+  "texto": "A piscina com deck abre às 9h e vai até as 20h. Enquanto a vila acorda, ela ainda está calma."
+ },
+ {
+  "tipo": "interno",
+  "foto": "praia-do-rosa.DWxKzsod_1gpwqa.webp",
+  "rotulo": "Tarde · Praia do Rosa",
+  "titulo": "A primeira praia do ano",
+  "texto": "A uns 5 minutos de carro. No dia 1º as vagas perto do mar acabam rápido, então leve paciência. Mar aberto, com ondas: respeite as condições do dia."
+ },
+ {
+  "tipo": "interno",
+  "foto": "lagoa-de-ibiraquera.BSHU_emg_28Rdv3.webp",
+  "rotulo": "Fim de tarde · Lagoa de Ibiraquera",
+  "titulo": "O primeiro pôr do sol de 2027",
+  "texto": "A lagoa fica a uns 2 minutos da pousada. Rasa e de água salobra, é onde o sol se põe refletido na água."
+ },
+ {
+  "tipo": "interno",
+  "foto": "apto-triplo-conforto-1.7rMX79ks_2gKC3J.webp",
+  "rotulo": "Noite · Na pousada",
+  "titulo": "O que sobrou da ceia vira jantar",
+  "texto": "A maioria das acomodações tem kitchenette. Se a turma preferir, a churrasqueira é só agendar na recepção."
+ },
+ {
+  "tipo": "resumo",
+  "rotulo": "Resumo pra print",
+  "titulo": "Seu dia 1º no Rosa",
+  "itens": [
+   "Cesta do café no quarto, por volta das 9h",
+   "Mergulho na piscina, aberta das 9h às 20h",
+   "Praia do Rosa à tarde, sem pressa",
+   "Pôr do sol na Lagoa de Ibiraquera",
+   "Jantar na kitchenette ou churrasco"
+  ]
+ },
+ {
+  "tipo": "cta",
+  "foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp",
+  "foto_h": 500,
+  "rotulo": "Pro primeiro dia do ano",
+  "titulo": "Comece 2027 com calma, na Aurema",
+  "itens": [
+   "Reserve direto no site",
+   "10% de desconto",
+   "link na bio"
+  ]
+ }
+]

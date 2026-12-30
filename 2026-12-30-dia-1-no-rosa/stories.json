@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos-site",
+ "telas": [
+  {"foto": "estrutura-real-50.DmPYwf1v_1vmr8a.webp", "foto_h": 620, "selo": "ENQUETE", "rotulo": "Amanhã é 31",
+   "titulo": "Onde você vai estar à meia-noite?", "texto": "Na areia, em casa ou ainda decidindo? Vota aí."},
+  {"foto": "praia-do-rosa.DWxKzsod_1gpwqa.webp", "foto_h": 620, "selo": "TESTE", "rotulo": "Virada no Rosa",
+   "titulo": "Na virada, dá pra entrar no mar à noite?", "texto": "Sim ou melhor não? A resposta vem no próximo story."},
+  {"foto": "cafe-da-manha-real-3.D6k2hb_H_X3NIc.webp", "foto_h": 560, "selo": "POST NOVO", "rotulo": "Dia 1º no Rosa",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Melhor não. A Praia do Rosa é mar aberto, com ondas. Depois de escurecer, fica na areia.",
+   "titulo": "O dia 1º inteiro, da cesta ao pôr do sol", "texto": "Está no post de hoje. Salva e manda pra quem vai junto."},
+  {"foto": "lagoa-de-ibiraquera.BSHU_emg_28Rdv3.webp", "foto_h": 620, "selo": "CAIXINHA", "rotulo": "Primeiro programa do ano",
+   "titulo": "O que você vai fazer primeiro em 2027?", "texto": "Conta na caixinha. A gente responde nos stories."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp", "foto_h": 620, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Janeiro e Carnaval",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
