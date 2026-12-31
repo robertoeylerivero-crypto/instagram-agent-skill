@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/fotos-site",
+ "telas": [
+  {"foto": "estrutura-real-1.CrMO27al_ZlBiSd.webp", "foto_h": 620, "selo": "ENQUETE", "rotulo": "Último dia de 2026",
+   "titulo": "A viagem da turma saiu este ano?", "texto": "Saiu ou ficou só no grupo? Vota aí."},
+  {"foto": "apto-premium-1.B2iClwy-_1z4An1.webp", "foto_h": 620, "selo": "TESTE", "rotulo": "Cabe todo mundo?",
+   "titulo": "Quantas acomodações tem a Aurema?", "texto": "4, 8 ou 12? A resposta vem no próximo story."},
+  {"foto": "estrutura-real-55.S6Vll5q2_Z1coWqg.webp", "foto_h": 560, "selo": "POST NOVO", "rotulo": "5 desculpas da turma",
+   "resposta_rotulo": "RESPOSTA", "resposta": "8, de suíte de casal a apartamento com 2 quartos.",
+   "titulo": "As 5 desculpas, uma por uma", "texto": "Está no post de hoje. Manda pro grupo que sempre adia."},
+  {"foto": "estrutura-real-52.DAnoguaX_ZBBB7E.webp", "foto_h": 620, "selo": "CAIXINHA", "rotulo": "Sua turma também?",
+   "titulo": "Qual outra desculpa a turma inventa?", "texto": "Conta na caixinha. A gente responde nos stories."},
+  {"foto": "hero-piscina-deck-praia-do-rosa.B9GaIB1Y_Z108Sba.webp", "foto_h": 620, "verde": true, "selo": "FELIZ 2027", "rotulo": "Janeiro e Carnaval",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
