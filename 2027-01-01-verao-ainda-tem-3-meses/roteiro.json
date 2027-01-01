@@ -1,0 +1,10 @@
+{"fotos_dir": "/home/claude/reel/fotos",
+ "cenas": [
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "titulo": "Perdeu a virada no Rosa?|O verão ainda tem 3 meses", "sub": "um dia na Aurema, Praia do Rosa", "dur": 2.6},
+  {"foto": "cafe-da-manha-real-3.webp", "titulo": "Janeiro começa|com a cesta das 9h", "sub": "café da manhã, cortesia da casa", "dur": 2.8},
+  {"foto": "estrutura-real-54.webp", "titulo": "Piscina com deck|até as 20h", "sub": "abre às 9h, sem pressa", "dur": 2.8},
+  {"foto": "praia-do-rosa.webp", "titulo": "Tarde de praia|no Rosa", "sub": "o centrinho fica a 1,3 km", "dur": 2.8},
+  {"foto": "estrutura-real-55.webp", "titulo": "Chuva de verão?|Ping-pong e pebolim", "sub": "na sala de jogos da pousada", "dur": 2.8},
+  {"foto": "estrutura-real-50.webp", "titulo": "À noite,|o deck acende", "sub": "churrasqueira: agende na recepção", "dur": 2.8}
+ ],
+ "cta": {"titulo": "Janeiro, fevereiro,|Carnaval: reserve direto", "sub": "10% de desconto garantido", "rodape": "link na bio · @pousadaaurema", "dur": 3.4}}

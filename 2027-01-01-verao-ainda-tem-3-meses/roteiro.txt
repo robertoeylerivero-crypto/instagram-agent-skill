@@ -1,0 +1,29 @@
+REEL · Sex 01/01/2027 · Perdeu a virada no Rosa? O verão ainda tem 3 meses · função: experiência (com desejo)
+Peça do dia (sexta, sem tema no calendário, que terminou em 27/11): Reel "um dia na Aurema".
+Ângulo novo: para quem não passou o Réveillon no Rosa. O verão (alta temporada até março) e o Carnaval (6 a 9/02) ainda estão pela frente.
+Fotos: só do site oficial, sem pessoas. Vídeo 1080x1920, H.264, 20 s, sem música: adicione um áudio em alta no app.
+
+0,0–2,6 s   hero-piscina-deck   "Perdeu a virada no Rosa? / O verão ainda tem 3 meses"   sub: um dia na Aurema, Praia do Rosa   (gancho)
+2,6–5,4 s   cafe-da-manha-real-3  "Janeiro começa / com a cesta das 9h"   sub: café da manhã, cortesia da casa   (identificação)
+5,4–8,2 s   estrutura-real-54   "Piscina com deck / até as 20h"   sub: abre às 9h, sem pressa   (experiência)
+8,2–11,0 s  praia-do-rosa       "Tarde de praia / no Rosa"   sub: o centrinho fica a 1,3 km   (experiência)
+11,0–13,8 s estrutura-real-55   "Chuva de verão? / Ping-pong e pebolim"   sub: na sala de jogos da pousada   (experiência)
+13,8–16,6 s estrutura-real-50   "À noite, / o deck acende"   sub: churrasqueira: agende na recepção   (desejo)
+16,6–20,0 s tela verde          "Janeiro, fevereiro, / Carnaval: reserve direto"   10% de desconto garantido · link na bio · @pousadaaurema   (conversão)
+
+Texto alternativo da capa:
+Deck de madeira com piscina da Pousada Aurema, cercado de palmeiras sob céu azul, com o texto "Perdeu a virada no Rosa? O verão ainda tem 3 meses".
+
+STORIES · 01/01 (postar direto no app: figurinhas não vão pelo Metricool). Figurinhas no espaço vazio embaixo do texto.
+1  story-1.jpg  Deck e piscina. Selo ENQUETE. "Onde você passou a virada?" / "Vota aí embaixo. Feliz 2027!"
+   Figurinha: ENQUETE — No Rosa / Em outra praia / Em casa.
+2  story-2.jpg  Praia do Rosa vista do alto. Selo TESTE. "Até quando vai a temporada de verão no Rosa?"
+   Figurinha: TESTE — Só janeiro / Até março (certa: Até março).
+3  story-3.jpg  Piscina e deck. Resposta: "Até março. E o Carnaval é de 6 a 9/02." "Um dia inteiro na Aurema, em 20 segundos"
+   Figurinha: compartilhar o Reel de hoje.
+4  story-4.jpg  Sala de jogos. Selo CAIXINHA. "Com quem você vem pro Rosa este ano?"
+   Figurinha: CAIXA DE PERGUNTAS.
+5  story-5.jpg  Fundo verde, deck iluminado. Selo RESERVA DIRETA. "10% de desconto reservando pelo site"
+   Figurinha: LINK https://auremabooking.com.br (texto "Reservar com 10%").
+
+POST DO GOOGLE (sexta): gbp.txt + gbp-foto.jpg (piscina com deck, recorte 4:3, 1024x768).

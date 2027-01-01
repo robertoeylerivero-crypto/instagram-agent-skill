@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/reel/fotos",
+ "telas": [
+  {"foto": "hero-piscina-deck-praia-do-rosa.webp", "foto_h": 640, "selo": "ENQUETE", "rotulo": "1º de janeiro",
+   "titulo": "Onde você passou a virada?", "texto": "Vota aí embaixo. Feliz 2027!"},
+  {"foto": "praia-do-rosa.webp", "foto_h": 600, "selo": "TESTE", "rotulo": "Verão no Rosa",
+   "titulo": "Até quando vai a temporada de verão no Rosa?", "texto": "Chuta: só janeiro ou até março? A resposta vem no próximo story."},
+  {"foto": "estrutura-real-54.webp", "foto_h": 600, "selo": "REEL NOVO", "rotulo": "Um dia na Aurema",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Até março. E o Carnaval é de 6 a 9/02.",
+   "titulo": "Um dia inteiro na Aurema, em 20 segundos", "texto": "Está no Reel de hoje."},
+  {"foto": "estrutura-real-55.webp", "foto_h": 640, "selo": "CAIXINHA", "rotulo": "Verão de 2027",
+   "titulo": "Com quem você vem pro Rosa este ano?", "texto": "Conta na caixinha: família, turma ou casal."},
+  {"foto": "estrutura-real-50.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Janeiro no Rosa",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}
