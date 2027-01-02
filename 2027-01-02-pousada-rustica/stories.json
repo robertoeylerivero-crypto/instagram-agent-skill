@@ -1,0 +1,14 @@
+{"fotos_dir": "/home/claude/reel/fotos",
+ "telas": [
+  {"foto": "estrutura-real-54.DxznSkK1_ZudBYB.webp", "foto_h": 640, "selo": "ENQUETE", "rotulo": "Sábado no Rosa",
+   "titulo": "Na viagem de verão, você é mais de quê?", "texto": "Vota aí embaixo: tudo chique ou simples e com charme?"},
+  {"foto": "cafe-da-manha-real-3.D6k2hb_H_X3NIc.webp", "foto_h": 600, "selo": "TESTE", "rotulo": "Café da manhã",
+   "titulo": "Na Aurema, o café da manhã vem como?", "texto": "Chuta: buffet ou na cesta? A resposta vem no próximo story."},
+  {"foto": "apto-triplo-conforto-1.7rMX79ks_2gKC3J.webp", "foto_h": 600, "selo": "REEL NOVO", "rotulo": "Pousada rústica",
+   "resposta_rotulo": "RESPOSTA", "resposta": "Na cesta, por volta das 9h, cortesia da casa.",
+   "titulo": "O que é rústico aqui, em 20 segundos", "texto": "Está no Reel de hoje."},
+  {"foto": "estrutura-real-51.Df2Zez_f_Z1CUJSH.webp", "foto_h": 640, "selo": "CAIXINHA", "rotulo": "Sua viagem",
+   "titulo": "O que não pode faltar numa pousada pra você?", "texto": "Conta na caixinha. A gente responde."},
+  {"foto": "estrutura-real-50.DmPYwf1v_1vmr8a.webp", "foto_h": 640, "verde": true, "selo": "RESERVA DIRETA", "rotulo": "Janeiro no Rosa",
+   "titulo": "10% de desconto reservando pelo site", "texto": "Toca no link ou chama no WhatsApp (48) 99100-8134."}
+ ]}

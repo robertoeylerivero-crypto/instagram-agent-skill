@@ -1,0 +1,24 @@
+REEL · Sáb 02/01/2027 · Estrutura: "Pousada rústica no Rosa: o que você encontra (e o que não encontra)" · função: confiança (com desejo)
+Peça do dia (sábado, sem tema no calendário, que terminou em 27/11): Reel sobre a estrutura.
+Arquivo: reel.mp4 (1080x1920, H.264, 20 s, sem música: adicionar um áudio em alta no app). Capa: 01-capa.jpg.
+Fotos: só do site oficial, sem pessoas, nenhuma com cara de IA (estrutura-real-54, apto-triplo-estandar-2, cafe-da-manha-real-3, apto-triplo-conforto-1, estrutura-real-55, estrutura-real-50).
+Ângulo novo em relação aos sábados anteriores (21/11 fim de tarde, 28/11 sem sair do portão, 05/12 Natal de chinelo, 12/12 cinco cantos, 26/12 seis números): explica o que "rústica" quer dizer na prática, com o que tem e o que não tem. Nenhuma legenda dos últimos 30 dias usou esse gancho.
+
+0,0-2,6 s   Prédios de tijolo e deck — "Pousada rústica no Rosa: o que você encontra" / (e o que não encontra)   [GANCHO]
+2,6-5,4 s   Quarto com tijolo à vista — "Tijolo à vista e madeira" / nos quartos e no deck da piscina   [IDENTIFICAÇÃO]
+5,4-8,2 s   Cesta do café — "Café na cesta, não no buffet" / cortesia, por volta das 9h   [EXPERIÊNCIA]
+8,2-11,0 s  Kitchenette (Apto Triplo Conforto) — "Kitchenette no quarto" / na maioria das acomodações   [EXPERIÊNCIA]
+11,0-13,8 s Ping-pong e pebolim — "Diversão simples" / ping-pong, pebolim e parquinho   [DESEJO]
+13,8-16,6 s Piscina iluminada à noite — "Sem bar, sem luxo: a noite é calma" / a 1,3 km do centrinho do Rosa   [DESEJO]
+16,6-20,0 s Tela verde — "Combina com a sua viagem?" / Reserve direto · 10% de desconto / link na bio · @pousadaaurema   [CONVERSÃO]
+
+Texto alternativo da capa: Prédios de tijolo à vista da Pousada Aurema com deck de madeira, piscina e gramado num dia de sol, com o título "Pousada rústica no Rosa: o que você encontra" e "(e o que não encontra)".
+
+STORIES · Sáb 02/01 · postar ao longo do dia, depois do Reel. Figurinhas no espaço vazio embaixo do texto.
+1  story-1.jpg  Prédios e deck. "Na viagem de verão, você é mais de quê?" Figurinha: ENQUETE — Tudo chique / Simples e com charme.
+2  story-2.jpg  Cesta do café. "Na Aurema, o café da manhã vem como?" Figurinha: TESTE — Buffet / Na cesta (correta: Na cesta).
+3  story-3.jpg  Kitchenette. Resposta "Na cesta, por volta das 9h, cortesia da casa." + "O que é rústico aqui, em 20 segundos". Figurinha: compartilhar o Reel de hoje por cima.
+4  story-4.jpg  Pérgola com balanço. "O que não pode faltar numa pousada pra você?" Figurinha: CAIXA DE PERGUNTAS.
+5  story-5.jpg  Fundo verde com a piscina iluminada. "10% de desconto reservando pelo site." Figurinha: LINK https://auremabooking.com.br (texto "Reservar com 10%").
+
+GOOGLE: sábado não tem post do Google.
